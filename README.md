@@ -1,7 +1,9 @@
 ## Hey 👋, I'm Mahmoud Hussein!
-<a href='https://www.linkedin.com/in/YOUR-LINKEDIN/'><img align='left' alt="linkedin" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/linkedin.svg" height='18px'/></a>
-<a href='https://www.kaggle.com/YOUR-KAGGLE/'><img alt="kaggle" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/kaggle.svg" height='18px'/></a>
 
+### 📫 Contact Me
+<a href='https://www.linkedin.com/in/mahmoud-hussein-b3211b312/'><img align='left' alt="linkedin" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/linkedin.svg" height='24px'/></a>
+<a href="mailto:your-email@example.com"><img align="left" alt="email" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" height="24px"/></a>
+<br/>
 
 I am a **Data Enthusiast** passionate about working with **Databases, Data Warehousing, Data Lakes, and Python**.  
 I enjoy learning new tools and technologies to analyze, process, and manage data efficiently. My main goal is to build scalable data solutions and move toward a career in **Data Engineering & Analytics**.  
@@ -15,9 +17,9 @@ I enjoy learning new tools and technologies to analyze, process, and manage data
 - 🔭 &nbsp; Currently learning and practicing **SQL, Python, and Data Warehouse concepts**  
 - 🤝 &nbsp; Open to collaborate on **data-related projects** (ETL, pipelines, analytics, etc.)  
 - 🌱 &nbsp; Exploring tools in **Data Engineering & Big Data**  
-- 👨🏻‍💻 &nbsp; Some of my practice projects are available on [Github](https://github.com/YOUR-GITHUB)  
+- 👨🏻‍💻 &nbsp; Some of my practice projects are available on [Github](https://github.com/mahmoudhussein123)  
 - 💬 &nbsp; Ask me about anything related to **Databases, SQL, and Data Engineering**  
-- 📫 &nbsp; Reach me on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/)  
+- 📫 &nbsp; Reach me on [LinkedIn](https://www.linkedin.com/in/mahmoud-hussein-b3211b312/)  
 
 <br>
 
@@ -30,6 +32,15 @@ I enjoy learning new tools and technologies to analyze, process, and manage data
 <a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/git-scm/git-scm.svg" align="left" alt="git" height='42px'/> </a>
 
 <br>
+
+### 📊 Github Stats
+<a href='https://github.com/mahmoudhussein123'>
+  
+![Stats Overview](https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/overview.svg)
+![Most Used Languages](https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/languages.svg)
+
+</a>
+
 
 ### 📊 Github Stats
 <a href='https://github.com/YOUR-GITHUB'>
